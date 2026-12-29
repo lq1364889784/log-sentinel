@@ -1,0 +1,22 @@
+id: web-high-4xx-rate
+title: High HTTP 4xx rate from one client
+description: >
+  One client produced a burst of 4xx responses. This can indicate forced
+  browsing, credential stuffing against an HTTP login, or a noisy scanner.
+severity: low
+status: stable
+mitre_attack:
+  - id: T1595
+    name: Active Scanning
+logsource:
+  category: web
+detection:
+  selection:
+    status|re: '^4\d\d$'
+  timeframe: 2m
+  condition: selection | count() by src_ip >= 30
+falsepositives:
+  - Clients with expired sessions retrying an API
+tags:
+  - attack.reconnaissance
+  - attack.t1595

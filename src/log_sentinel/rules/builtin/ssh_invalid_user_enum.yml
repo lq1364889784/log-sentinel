@@ -1,0 +1,29 @@
+id: ssh-invalid-user-enum
+title: SSH invalid-user enumeration
+description: >
+  One source address probed many distinct nonexistent accounts over SSH.
+  Attackers enumerate usernames before password guessing.
+severity: high
+status: stable
+mitre_attack:
+  - id: T1589.001
+    name: Credentials
+  - id: T1110.001
+    name: Password Guessing
+logsource:
+  category: auth
+  product: linux
+  service: sshd
+detection:
+  selection:
+    event_type:
+      - ssh_invalid_user
+      - ssh_failed
+    invalid_user: true
+  timeframe: 10m
+  condition: selection | count_distinct(user) by src_ip >= 5
+falsepositives:
+  - Vulnerability scanners operated by the asset owner
+tags:
+  - attack.reconnaissance
+  - attack.t1589.001

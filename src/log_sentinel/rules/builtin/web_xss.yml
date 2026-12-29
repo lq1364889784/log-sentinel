@@ -1,0 +1,23 @@
+id: web-xss
+title: Cross-site scripting pattern in HTTP request
+description: >
+  The request URL contains script tags, javascript: URLs, or common XSS event
+  handler probes.
+severity: high
+status: stable
+mitre_attack:
+  - id: T1190
+    name: Exploit Public-Facing Application
+  - id: T1059.007
+    name: JavaScript
+logsource:
+  category: web
+detection:
+  selection:
+    url|re: '(?i)(<script|javascript:|onerror\s*=|onload\s*=|onmouseover\s*=|<img[^>]+src)'
+  condition: selection
+falsepositives:
+  - Applications that legitimately pass HTML snippets in query strings
+tags:
+  - attack.initial_access
+  - attack.t1190

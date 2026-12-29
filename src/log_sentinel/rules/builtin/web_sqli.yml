@@ -1,0 +1,22 @@
+id: web-sql-injection
+title: SQL injection pattern in HTTP request
+description: >
+  The request URL contains SQL injection probes such as UNION SELECT, boolean
+  tautologies, or time-delay functions.
+severity: high
+status: stable
+mitre_attack:
+  - id: T1190
+    name: Exploit Public-Facing Application
+logsource:
+  category: web
+detection:
+  selection:
+    url|re: '(?i)(union(\s|/\*.*\*/|\+)+select|sleep\s*\(|benchmark\s*\(|or\s+1\s*=\s*1|''\s*or\s+''|information_schema|waitfor\s+delay)'
+  condition: selection
+falsepositives:
+  - Security scanners operated by the asset owner
+  - Application search strings that mention SQL keywords
+tags:
+  - attack.initial_access
+  - attack.t1190

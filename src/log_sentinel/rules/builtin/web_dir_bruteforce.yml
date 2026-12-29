@@ -1,0 +1,23 @@
+id: web-directory-bruteforce
+title: Directory brute force (high 404 rate)
+description: >
+  One client generated a large number of HTTP 404 responses in a short window,
+  which is the usual footprint of content discovery tools.
+severity: medium
+status: stable
+mitre_attack:
+  - id: T1595.003
+    name: Wordlist Scanning
+logsource:
+  category: web
+detection:
+  selection:
+    status: 404
+  timeframe: 2m
+  condition: selection | count() by src_ip >= 20
+falsepositives:
+  - Broken crawlers
+  - Single-page apps that 404 missing assets
+tags:
+  - attack.reconnaissance
+  - attack.t1595.003
