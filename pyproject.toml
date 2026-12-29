@@ -7,7 +7,7 @@ name = "log-sentinel"
 version = "0.1.0"
 description = "Log-based threat detection CLI for Linux auth logs and web access logs"
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.9"
 authors = [{ name = "log-sentinel contributors" }]
 keywords = [
@@ -24,7 +24,6 @@ classifiers = [
   "Environment :: Console",
   "Intended Audience :: Information Technology",
   "Intended Audience :: System Administrators",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.9",

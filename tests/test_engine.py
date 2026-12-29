@@ -2,14 +2,13 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from tests.conftest import make_event
-
 from log_sentinel.engine import DetectionEngine, scan_events
 from log_sentinel.ingest import flatten_events, parse_paths
 from log_sentinel.matching import event_matches_rule_source, field_matches, selection_matches
 from log_sentinel.models import Severity
 from log_sentinel.rules.loader import load_rules
 from log_sentinel.rules.schema import FieldMatch
+from tests.conftest import make_event
 
 
 def test_sample_scan_fires_expected_rules(samples_dir, builtin_rules):
