@@ -1,0 +1,35 @@
+id: web-scanner-user-agent
+title: Web scanner user-agent
+description: >
+  The User-Agent header matches a known offensive scanning tool such as sqlmap,
+  Nikto, Nmap, Nessus, or dirb.
+severity: medium
+status: stable
+mitre_attack:
+  - id: T1595.002
+    name: Vulnerability Scanning
+logsource:
+  category: web
+detection:
+  selection:
+    user_agent|contains:
+      - sqlmap
+      - nikto
+      - nmap
+      - nessus
+      - dirbuster
+      - dirb
+      - gobuster
+      - wpscan
+      - masscan
+      - zgrab
+      - nuclei
+      - acunetix
+      - netsparker
+      - openvas
+  condition: selection
+falsepositives:
+  - Authorized vulnerability scans
+tags:
+  - attack.reconnaissance
+  - attack.t1595.002

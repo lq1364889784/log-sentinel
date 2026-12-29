@@ -1,0 +1,51 @@
+Dec 28 03:10:17 web01 sshd[2201]: Accepted publickey for alice from 198.51.100.10 port 51000 ssh2
+Dec 28 03:10:34 web01 sshd[2202]: Accepted publickey for bob from 198.51.100.10 port 51001 ssh2
+Dec 28 03:10:51 web01 sshd[2203]: Accepted publickey for alice from 198.51.100.10 port 51002 ssh2
+Dec 28 03:14:03 web01 sshd[2204]: Invalid user oracle from 198.51.100.23
+Dec 28 03:14:04 web01 sshd[2205]: Failed password for invalid user oracle from 198.51.100.23 port 52000 ssh2
+Dec 28 03:14:07 web01 sshd[2206]: Invalid user postgres from 198.51.100.23
+Dec 28 03:14:08 web01 sshd[2207]: Failed password for invalid user postgres from 198.51.100.23 port 52001 ssh2
+Dec 28 03:14:11 web01 sshd[2208]: Invalid user mysql from 198.51.100.23
+Dec 28 03:14:12 web01 sshd[2209]: Failed password for invalid user mysql from 198.51.100.23 port 52002 ssh2
+Dec 28 03:14:15 web01 sshd[2210]: Invalid user ftpuser from 198.51.100.23
+Dec 28 03:14:16 web01 sshd[2211]: Failed password for invalid user ftpuser from 198.51.100.23 port 52003 ssh2
+Dec 28 03:14:19 web01 sshd[2212]: Invalid user test from 198.51.100.23
+Dec 28 03:14:20 web01 sshd[2213]: Failed password for invalid user test from 198.51.100.23 port 52004 ssh2
+Dec 28 03:14:23 web01 sshd[2214]: Invalid user guest from 198.51.100.23
+Dec 28 03:14:24 web01 sshd[2215]: Failed password for invalid user guest from 198.51.100.23 port 52005 ssh2
+Dec 28 03:14:27 web01 sshd[2216]: Invalid user ubuntu from 198.51.100.23
+Dec 28 03:14:28 web01 sshd[2217]: Failed password for invalid user ubuntu from 198.51.100.23 port 52006 ssh2
+Dec 28 03:14:31 web01 sshd[2218]: Invalid user admin from 198.51.100.23
+Dec 28 03:14:32 web01 sshd[2219]: Failed password for invalid user admin from 198.51.100.23 port 52007 ssh2
+Dec 28 03:14:35 web01 sshd[2220]: Invalid user git from 198.51.100.23
+Dec 28 03:14:36 web01 sshd[2221]: Failed password for invalid user git from 198.51.100.23 port 52008 ssh2
+Dec 28 03:14:39 web01 sshd[2222]: Invalid user nagios from 198.51.100.23
+Dec 28 03:14:40 web01 sshd[2223]: Failed password for invalid user nagios from 198.51.100.23 port 52009 ssh2
+Dec 28 03:18:08 web01 sshd[2224]: Failed password for root from 203.0.113.50 port 53000 ssh2
+Dec 28 03:18:16 web01 sshd[2225]: Failed password for root from 203.0.113.50 port 53001 ssh2
+Dec 28 03:18:24 web01 sshd[2226]: Failed password for root from 203.0.113.50 port 53002 ssh2
+Dec 28 03:18:32 web01 sshd[2227]: Failed password for root from 203.0.113.50 port 53003 ssh2
+Dec 28 03:18:40 web01 sshd[2228]: Failed password for root from 203.0.113.50 port 53004 ssh2
+Dec 28 03:18:48 web01 sshd[2229]: Failed password for root from 203.0.113.50 port 53005 ssh2
+Dec 28 03:18:56 web01 sshd[2230]: Failed password for root from 203.0.113.50 port 53006 ssh2
+Dec 28 03:19:04 web01 sshd[2231]: Failed password for root from 203.0.113.50 port 53007 ssh2
+Dec 28 03:19:12 web01 sshd[2232]: Failed password for root from 203.0.113.50 port 53008 ssh2
+Dec 28 03:19:20 web01 sshd[2233]: Failed password for root from 203.0.113.50 port 53009 ssh2
+Dec 28 03:19:28 web01 sshd[2234]: Failed password for root from 203.0.113.50 port 53010 ssh2
+Dec 28 03:19:36 web01 sshd[2235]: Failed password for root from 203.0.113.50 port 53011 ssh2
+Dec 28 03:22:06 web01 sshd[2236]: Failed password for deploy from 203.0.113.88 port 54000 ssh2
+Dec 28 03:22:12 web01 sshd[2237]: Failed password for deploy from 203.0.113.88 port 54001 ssh2
+Dec 28 03:22:18 web01 sshd[2238]: Failed password for deploy from 203.0.113.88 port 54002 ssh2
+Dec 28 03:22:24 web01 sshd[2239]: Failed password for deploy from 203.0.113.88 port 54003 ssh2
+Dec 28 03:22:30 web01 sshd[2240]: Failed password for deploy from 203.0.113.88 port 54004 ssh2
+Dec 28 03:22:36 web01 sshd[2241]: Failed password for deploy from 203.0.113.88 port 54005 ssh2
+Dec 28 03:22:42 web01 sshd[2242]: Failed password for deploy from 203.0.113.88 port 54006 ssh2
+Dec 28 03:22:47 web01 sshd[2243]: Accepted password for deploy from 203.0.113.88 port 54020 ssh2
+Dec 28 03:24:47 web01 sshd[2244]: Accepted publickey for root from 198.51.100.2 port 40022 ssh2
+Dec 28 03:27:47 web01 sudo[3101]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/id
+Dec 28 03:28:07 web01 sudo[3102]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Dec 28 03:28:22 web01 sudo[3103]: deploy : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/bin/bash
+Dec 28 03:29:22 web01 sudo[3104]: bob : 3 incorrect password attempts ; TTY=pts/2 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/bash
+Dec 28 03:29:47 web01 sudo[3105]: bob : 3 incorrect password attempts ; TTY=pts/2 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/id
+Dec 28 03:31:47 web01 sshd[2245]: Connection closed by authenticating user root 203.0.113.50 port 53111 [preauth]
+this line is intentionally malformed and should be counted as unparsed

@@ -1,0 +1,11 @@
+2026-12-28T04:02:01.123456+00:00 db01 sshd[1801]: Accepted publickey for backup from 198.51.100.10 port 44100 ssh2
+Dec 28 04:05:07 db01 sshd[1801]: Failed password for root from 203.0.113.77 port 55000 ssh2
+Dec 28 04:05:14 db01 sshd[1802]: Failed password for root from 203.0.113.77 port 55001 ssh2
+Dec 28 04:05:21 db01 sshd[1803]: Failed password for root from 203.0.113.77 port 55002 ssh2
+Dec 28 04:05:28 db01 sshd[1804]: Failed password for root from 203.0.113.77 port 55003 ssh2
+Dec 28 04:05:35 db01 sshd[1805]: Failed password for root from 203.0.113.77 port 55004 ssh2
+Dec 28 04:05:42 db01 sshd[1806]: Failed password for root from 203.0.113.77 port 55005 ssh2
+Dec 28 04:05:49 db01 sshd[1807]: Failed password for root from 203.0.113.77 port 55006 ssh2
+Dec 28 04:05:56 db01 sshd[1808]: Failed password for root from 203.0.113.77 port 55007 ssh2
+Dec 28 04:06:03 db01 sshd[1809]: Failed password for root from 203.0.113.77 port 55008 ssh2
+Dec 28 04:06:13 db01 sshd[1900]: Invalid user admin from 203.0.113.77 port 55020

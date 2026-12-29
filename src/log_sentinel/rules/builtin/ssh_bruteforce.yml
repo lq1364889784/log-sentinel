@@ -1,0 +1,25 @@
+id: ssh-bruteforce
+title: SSH brute force
+description: >
+  Multiple failed SSH authentications from a single source address within a
+  short window. Typical of password guessing against sshd.
+severity: high
+status: stable
+mitre_attack:
+  - id: T1110.001
+    name: Password Guessing
+logsource:
+  category: auth
+  product: linux
+  service: sshd
+detection:
+  selection:
+    event_type: ssh_failed
+  timeframe: 5m
+  condition: selection | count() by src_ip >= 8
+falsepositives:
+  - Users mistyping a password
+  - Automation with a stale credential
+tags:
+  - attack.credential_access
+  - attack.t1110.001

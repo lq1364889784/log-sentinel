@@ -1,0 +1,30 @@
+id: ssh-success-after-failures
+title: Successful SSH login after repeated failures
+description: >
+  A source address accumulated several failed SSH logins and then authenticated
+  successfully. This pattern is consistent with a guessed or stuffed password.
+severity: critical
+status: stable
+mitre_attack:
+  - id: T1110.001
+    name: Password Guessing
+  - id: T1078
+    name: Valid Accounts
+logsource:
+  category: auth
+  product: linux
+  service: sshd
+detection:
+  failures:
+    event_type: ssh_failed
+  success:
+    event_type: ssh_accepted
+  timeframe: 15m
+  condition: failures | count() by src_ip >= 5 then success
+falsepositives:
+  - A user who failed several times and then typed the password correctly
+tags:
+  - attack.credential_access
+  - attack.initial_access
+  - attack.t1110.001
+  - attack.t1078

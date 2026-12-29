@@ -1,0 +1,24 @@
+id: ssh-root-login
+title: Successful SSH login as root
+description: >
+  sshd accepted a login for the root account. Direct root SSH is disabled in
+  most hardened baselines and should be reviewed.
+severity: medium
+status: stable
+mitre_attack:
+  - id: T1078.003
+    name: Local Accounts
+logsource:
+  category: auth
+  product: linux
+  service: sshd
+detection:
+  selection:
+    event_type: ssh_accepted
+    user: root
+  condition: selection
+falsepositives:
+  - Break-glass root access from a jump host
+tags:
+  - attack.initial_access
+  - attack.t1078.003

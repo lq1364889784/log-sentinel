@@ -1,0 +1,23 @@
+id: web-command-injection
+title: Command injection pattern in HTTP request
+description: >
+  The request URL contains shell metacharacters followed by common Unix
+  commands, consistent with OS command injection probes.
+severity: critical
+status: stable
+mitre_attack:
+  - id: T1059.004
+    name: Unix Shell
+  - id: T1190
+    name: Exploit Public-Facing Application
+logsource:
+  category: web
+detection:
+  selection:
+    url|re: '(?i)(;|\||`|\$\()\s*(cat|wget|curl|id|uname|whoami|nc|bash|sh|python|perl)\b'
+  condition: selection
+falsepositives:
+  - Rare application parameters that include shell examples
+tags:
+  - attack.execution
+  - attack.t1059.004

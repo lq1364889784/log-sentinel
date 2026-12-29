@@ -1,0 +1,24 @@
+id: sudo-auth-failures
+title: Repeated sudo authentication failures
+description: >
+  sudo reported incorrect password attempts. Repeated failures can indicate a
+  local user trying to escalate privileges without the root password.
+severity: medium
+status: stable
+mitre_attack:
+  - id: T1548.003
+    name: Sudo and Sudo Caching
+logsource:
+  category: auth
+  product: linux
+  service: sudo
+detection:
+  selection:
+    event_type: sudo_auth_failure
+  timeframe: 10m
+  condition: selection | count() by user >= 2
+falsepositives:
+  - Users mistyping their password at the sudo prompt
+tags:
+  - attack.privilege_escalation
+  - attack.t1548.003

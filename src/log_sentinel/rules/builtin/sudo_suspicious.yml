@@ -1,0 +1,36 @@
+id: sudo-suspicious-command
+title: Suspicious sudo command
+description: >
+  A sudo command accessed credential material, spawned an interactive root
+  shell, or changed file privileges. These commands are common after a foothold.
+severity: high
+status: stable
+mitre_attack:
+  - id: T1548.003
+    name: Sudo and Sudo Caching
+logsource:
+  category: auth
+  product: linux
+  service: sudo
+detection:
+  selection:
+    event_type: sudo_command
+    command|contains:
+      - /etc/shadow
+      - /etc/gshadow
+      - /etc/sudoers
+      - visudo
+      - /bin/bash
+      - /bin/sh
+      - bash -i
+      - chmod 4755
+      - chmod u+s
+      - useradd
+      - usermod
+      - passwd
+  condition: selection
+falsepositives:
+  - Administrators performing approved account maintenance
+tags:
+  - attack.privilege_escalation
+  - attack.t1548.003
