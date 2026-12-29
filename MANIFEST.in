@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+include README.zh-CN.md
+include CHANGELOG.md
+include CONTRIBUTING.md
+recursive-include samples *
+recursive-include src/log_sentinel/rules/builtin *.yml
